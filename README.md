@@ -51,7 +51,7 @@ Ejects the Create React App configuration, providing full control over the under
 
 ## Related Repository
 
-- Backend: [Local LLM Chat API](https://github.com/subodhin/local-llm-chat-api)
+- Backend: [Local LLM Chat API](https://github.com/subodhin/local-llm-chat)
 
 ## Learn More
 
