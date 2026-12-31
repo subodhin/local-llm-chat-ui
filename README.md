@@ -1,3 +1,8 @@
+## Background
+
+An early exploration of LLM integration and locally hosted Small Language Models (SLMs), built as a hands-on experiment in conversational AI application development.
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
